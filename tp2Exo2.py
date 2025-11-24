@@ -1,5 +1,5 @@
-variable1 = int(input("Entrée un premier nombre "))
-variable2 = int(input("Entrée un deuxieme nombre "))
+variable1 = float(input("Entrée un premier nombre "))
+variable2 = float(input("Entrée un deuxieme nombre "))
 resultat = variable1 + variable2
 
 print("Resultat : ",resultat)
